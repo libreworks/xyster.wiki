@@ -5,4 +5,4 @@ Welcome to the Xyster wiki.
 ## Features
 
 * [Object-relational mapping](Orm)
-* [Dependency injection](Dependency-injection)
+* [Dependency injection](Dependency_injection)
